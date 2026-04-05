@@ -1,0 +1,261 @@
+/* Reset & Base Styles */
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #f5fbff;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    font-size: 2vw;
+}
+h2 {
+    text-align: center;
+    font-size: 1.5vw;
+    padding-left: 5.5%;
+}
+h4 {
+    width: 100%;
+    text-align: left;
+    color: rgb(0, 0, 0);
+    font-size: 1.4em;
+    white-space: nowrap;
+    padding-bottom: 5%;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.11vw;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+/* Navigation Bar */
+/* Navbar container */
+.topnav {
+    display: flex;
+    justify-content: space-between; /* left logo, right links */
+    align-items: center;
+    width: 100%;
+    height: 80px; /* increased height */
+    background-color: rgba(192, 230, 240, 0.85); /* semi-transparent */
+    padding: 0 20px; /* side padding */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.nav-left .logo {
+    max-width: 200px; /* adjust logo height */
+    width: auto;
+}
+
+/* Navbar links on the right */
+.nav-right {
+    display: flex;
+    gap: 20px; /* space between links */
+}
+
+.nav-right a {
+    color: black;
+    text-decoration: none;
+    font-size: 1.1vw;
+    line-height: 80px; /* vertically center links in navbar */
+    padding: 0 10px;
+}
+
+.nav-right a:hover {
+    background-color: rgba(138, 203, 222, 0.9);
+    color: black;
+    border-radius: 5px; /* optional hover effect */
+}
+
+#img1, #img2, #img3, #img4, #img5, #img6 {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: block;
+    margin: 0 auto;
+}
+
+/* Background Images */
+.bg-img {
+    min-width: 500px;
+    min-height: 720px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding-left: 1%;
+    padding-top: 0.5%;
+    opacity: 0.70;
+}
+
+/* Container */
+.container {
+    position: absolute;
+    margin: 1.3vw 20px;
+    width: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #e5f3fd;
+}
+.row {
+    padding: 1em 10em;
+}
+.row.primary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.column {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 2em;
+    min-height: 15em;
+}
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+li:not(:first-child) {
+    margin-top: 0.8em;
+}
+ul li a {
+    color: #000000;
+    text-decoration: none;
+}
+ul li a:hover {
+    color: #c7940a;
+}
+.copyright p {
+    font-size: 0.9em;
+    text-align: right;
+    padding: 2em 2em;
+    background-color: #d1e5f4;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    text-align: center;
+}
+table, th, td {
+    border: 0.01vw solid white;
+    background-color: #d0efff;
+}
+th {
+    color: white;
+    background-color: #64bafc;
+    font-size: 1.5vw;
+}
+table tr td:hover {
+    background-color: #e5f3fd;
+}
+table tr p {
+    font-size: 1.11vw;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+table a {
+    text-decoration: none;
+    padding: 16px 16px;
+    background-color: rgb(237, 237, 255);
+    color: #000000;
+}
+table a:hover {
+    background-color: #e5f3fd;
+}
+
+/* Images & Videos */
+#img1, #img2, #img3, #img4, #img5, #img6 {
+    width: auto;
+    height: auto;
+}
+#img3, #img4, #img5 {
+    padding: 2% 2% 2% 15%;
+}
+#img6 {
+    width: 768px;
+    height: 110px;
+}
+video, iframe {
+    width: 40vw;
+    height: 25vw;
+}
+
+/* Flex containers */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+.flex-container > div {
+    margin: 10px;
+    padding: 20px;
+    font-size: 2vw;
+}
+.flex-container div a {
+    text-decoration: none;
+    color: black;
+}
+.flex-container div a:hover {
+    color: black;
+}
+
+/* Links */
+.links, .threats {
+    display: flex;
+    justify-content: center;
+}
+.links a {
+    color: #000000;
+    background-color: #9ccbb8;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1.063rem;
+}
+.links a:hover {
+    background-color: #c0dfd3;
+    color: black;
+}
+.threats a {
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1.11vw;
+}
+.threats a:hover {
+    background-color: #82c888;
+}
+.bg-img {
+    background-image: url("../images/hp4.jpg"); /* your chosen default image */
+    min-width: 500px;
+    min-height: 710px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding-left: 1%;
+    padding-top: 0.5%;
+}
